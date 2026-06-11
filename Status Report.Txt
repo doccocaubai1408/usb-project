@@ -1,0 +1,17 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [Free Documents]
+   Generated File[PCB1.GD1]
+   Generated File[PCB1.GD2]
+   Generated File[PCB1.GD3]
+   Generated File[PCB1.GD4]
+   Generated File[PCB1.GD5]
+   Generated File[PCB1.RUL]
+   Generated File[PCB1.EXTREP]
+   Generated File[PCB1.REP]
+
+
+Files Generated   : 8
+Documents Printed : 0
+
+Finished Output Generation At 6:26:22 PM On 5/5/2026

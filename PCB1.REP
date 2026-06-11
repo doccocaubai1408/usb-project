@@ -1,0 +1,69 @@
+*************************************************************
+FileName = PCB1.GBR
+AutoAperture = True
+*************************************************************
+Generating : Drill Drawing
+      File : PCB1.GD1
+
+    Adding Drill Pair : Top Layer 1-Bottom Layer 1
+
+    Adding Layer      : Drill Drawing
+
+
+Used DCodes :
+    D10
+    D11
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : PCB1.GD2
+
+    Adding Drill Pair : Top Layer 1-GND
+
+    Adding Layer      : Drill Drawing
+
+
+Used DCodes :
+    D11
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : PCB1.GD3
+
+    Adding Drill Pair : Top Layer 1-3V3_MCU
+
+    Adding Layer      : Drill Drawing
+
+
+Used DCodes :
+    D11
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : PCB1.GD4
+
+    Adding Drill Pair : GND-Bottom Layer 1
+
+    Adding Layer      : Drill Drawing
+
+
+Used DCodes :
+    D11
+*************************************************************
+
+*************************************************************
+Generating : Drill Drawing
+      File : PCB1.GD5
+
+    Adding Drill Pair : 3V3_MCU-Bottom Layer 1
+
+    Adding Layer      : Drill Drawing
+
+
+Used DCodes :
+    D11
+*************************************************************
+

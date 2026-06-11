@@ -1,0 +1,101 @@
+Added Component: Designator=J1(2171790001_MOL)
+Add component (AddParameter): Name = "Mfr_Name"; Value = "Molex Connector Corporation"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RefDes"; Value = "RefDes"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "Type"; VariantName = "[No Variations]"
+Added Component: Designator=MK1(MIC_INMP441ACEZ-R7)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/INMP441ACEZ-R7/TDK/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "TDK InvenSense"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "INMP441ACEZ-R7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "LGA-9 TDK InvenSense"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/INMP441ACEZ-R7/TDK/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=(BGA184C50P17X17_900X900X98)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = "MCXN947VDFT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = "https://www.arrow.com/en/products/mcxn947vdft/nxp-semiconductors?utm_currency=USD&region=nac"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.nxp.com/docs/en/package-information/SOT2172-1.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "0.98mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "NXP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "MCXN947VDFT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "771-MCXN947VDFT"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/NXP-Semiconductors/MCXN947VDFT?qs=Z%252BL2brAPG1LCTJ7PAuK4bA%3D%3D"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=RST Pin=-A10
+Added Pin To Net: NetName=CLK Pin=-A12
+Added Pin To Net: NetName=IO1 Pin=-A14
+Added Pin To Net: NetName=UART_RX Pin=-A17
+Added Pin To Net: NetName=UART_TX Pin=-B17
+Added Pin To Net: NetName=SCK Pin=-D1
+Added Pin To Net: NetName=GND Pin=-D6
+Added Pin To Net: NetName=GND Pin=-D12
+Added Pin To Net: NetName=GND Pin=-E5
+Added Pin To Net: NetName=GND Pin=-E13
+Added Pin To Net: NetName=SD Pin=-F1
+Added Pin To Net: NetName=GND Pin=-G2
+Added Pin To Net: NetName=3V3_MCU Pin=-G7
+Added Pin To Net: NetName=3V3_MCU Pin=-G11
+Added Pin To Net: NetName=WS Pin=-H1
+Added Pin To Net: NetName=GND Pin=-H5
+Added Pin To Net: NetName=3V3_MCU Pin=-H6
+Added Pin To Net: NetName=3V3_MCU Pin=-H8
+Added Pin To Net: NetName=GND Pin=-H9
+Added Pin To Net: NetName=3V3_MCU Pin=-H10
+Added Pin To Net: NetName=3V3_MCU Pin=-H12
+Added Pin To Net: NetName=GND Pin=-H13
+Added Pin To Net: NetName=GND Pin=-J4
+Added Pin To Net: NetName=GND Pin=-J8
+Added Pin To Net: NetName=GND Pin=-J10
+Added Pin To Net: NetName=GND Pin=-J14
+Added Pin To Net: NetName=LR Pin=-K1
+Added Pin To Net: NetName=3V3_LDO_MCU Pin=-K6
+Added Pin To Net: NetName=3V3_MCU Pin=-K8
+Added Pin To Net: NetName=GND Pin=-K9
+Added Pin To Net: NetName=3V3_MCU Pin=-L7
+Added Pin To Net: NetName=3V3_MCU Pin=-N5
+Added Pin To Net: NetName=GND Pin=-N13
+Added Pin To Net: NetName=3V3_MCU Pin=-P4
+Added Pin To Net: NetName=GND Pin=-P6
+Added Pin To Net: NetName=GND Pin=-P7
+Added Pin To Net: NetName=GND Pin=-P9
+Added Pin To Net: NetName=GND Pin=-P12
+Added Pin To Net: NetName=GND Pin=-P14
+Added Pin To Net: NetName=3V3_LDO_MCU Pin=-P15
+Added Pin To Net: NetName=GND Pin=-P16
+Added Pin To Net: NetName=3V3_MCU Pin=-R4
+Added Pin To Net: NetName=3V3_MCU Pin=-R5
+Added Pin To Net: NetName=GND Pin=-R6
+Added Pin To Net: NetName=3V3_MCU Pin=-R12
+Added Pin To Net: NetName=D+ Pin=-R13
+Added Pin To Net: NetName=D- Pin=-R14
+Added Pin To Net: NetName=Net_R15 Pin=-R15
+Added Pin To Net: NetName=Net_T14 Pin=-T14
+Added Pin To Net: NetName=Net_T15 Pin=-T15
+Added Pin To Net: NetName=GND Pin=-T16
+Added Pin To Net: NetName=3V3_MCU Pin=-T17
+Added Pin To Net: NetName=USB_5V Pin=-U14
+Added Pin To Net: NetName=GND Pin=J1-A1/B12
+Added Pin To Net: NetName=GND Pin=J1-A1/B12
+Added Pin To Net: NetName=GND Pin=J1-A1/B12
+Added Pin To Net: NetName=GND Pin=J1-A1/B12
+Added Pin To Net: NetName=GND Pin=J1-A1/B12
+Added Pin To Net: NetName=USB_5V Pin=J1-A4/B9
+Added Pin To Net: NetName=CC1 Pin=J1-A5
+Added Pin To Net: NetName=D+ Pin=J1-A6
+Added Pin To Net: NetName=D- Pin=J1-A7
+Added Pin To Net: NetName=GND Pin=J1-A8
+Added Pin To Net: NetName=GND Pin=J1-B1/A12
+Added Pin To Net: NetName=USB_5V Pin=J1-B4/A9
+Added Pin To Net: NetName=CC2 Pin=J1-B5
+Added Pin To Net: NetName=D+ Pin=J1-B6
+Added Pin To Net: NetName=D- Pin=J1-B7
+Added Pin To Net: NetName=GND Pin=J1-B8
+Added Pin To Net: NetName=SCK Pin=MK1-1
+Added Pin To Net: NetName=SD Pin=MK1-2
+Added Pin To Net: NetName=WS Pin=MK1-3
+Added Pin To Net: NetName=LR Pin=MK1-4
+Added Pin To Net: NetName=GND Pin=MK1-5
+Added Pin To Net: NetName=GND Pin=MK1-6
+Added Pin To Net: NetName=3V3_LDO_MCU Pin=MK1-7
+Added Pin To Net: NetName=3V3_LDO_MCU Pin=MK1-8
+Added Pin To Net: NetName=GND Pin=MK1-9
+Added Member To Class: ClassName=USB_TYPEC Member=Component J1 2171790001
+Added Member To Class: ClassName=MICROPHONE Member=Component MK1 INMP441ACEZ-R7
+Added Member To Class: ClassName=power_sys Member=Component  MCXN947VDFT

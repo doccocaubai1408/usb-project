@@ -1,0 +1,34 @@
+Added Component: Designator=D1(QFN65P500X500X95-21N)
+Add component (AddParameter): Name = "Arrow Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Arrow Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.nxp.com/docs/en/package-information/SOT662-1.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "0.95mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "NXP"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "HVQFN20"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=J2(CF4210FH0R005NH)
+Add component (AddParameter): Name = "Avnet Part Number"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Avnet Price/Stock"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet Link"; Value = "https://www.cvilux.com/uploads/drawings/101/210/CF4201S.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "1.06mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "CviLux Corporation"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "CF4210FH0R0-05-NH"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=-D9
+Added Pin To Net: NetName=IO1 Pin=D1-3
+Added Pin To Net: NetName=CLK Pin=D1-13
+Added Pin To Net: NetName=RST Pin=D1-14
+Added Pin To Net: NetName=3V3_LDO_MCU Pin=D1-18
+Added Pin To Net: NetName=GND Pin=D1-19
+Added Pin To Net: NetName=GND Pin=J2-1
+Added Pin To Net: NetName=3V3_LDO_MCU Pin=J2-3
+Added Pin To Net: NetName=GND Pin=J2-4
+Added Pin To Net: NetName=UART_RX Pin=J2-6
+Added Pin To Net: NetName=UART_TX Pin=J2-7
+Added Pin To Net: NetName=Net_T15 Pin=J2-8
+Added Pin To Net: NetName=Net_T14 Pin=J2-9
+Added Pin To Net: NetName=GND Pin=J2-10
+Added Pin To Net: NetName=GND Pin=J2-11
+Added Pin To Net: NetName=GND Pin=J2-12
+Added Member To Class: ClassName=SEC Member=Component D1 HVQFN20
+Added Member To Class: ClassName=FG Member=Component J2 CF4210FH0R0-05-NH

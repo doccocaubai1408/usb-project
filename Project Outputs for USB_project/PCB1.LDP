@@ -1,0 +1,7 @@
+Layer Pairs Export File for PCB: F:\USB_project\PCB1.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=pcb1-roundholes.txt|DrillLayers=gtl,gp1,gp2,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=pcb1-slotholes.txt|DrillLayers=gtl,gp1,gp2,gbl
+LayersSetName=Top1_GND_Blind_Vias|DrillFile=pcb1-roundholes.tx1|DrillLayers=gtl,gp1
+LayersSetName=Top1_3V3_MCU_Blind_Vias|DrillFile=pcb1-roundholes.tx2|DrillLayers=gtl,gp1,gp2
+LayersSetName=GND_Bottom1_Blind_Vias|DrillFile=pcb1-roundholes.tx3|DrillLayers=gp1,gp2,gbl
+LayersSetName=3V3_MCU_Bottom1_Blind_Vias|DrillFile=pcb1-roundholes.tx4|DrillLayers=gp2,gbl

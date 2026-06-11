@@ -1,0 +1,12 @@
+G04:AMPARAMS|DCode=23|XSize=39.4mil|YSize=55.1mil|CornerRadius=0mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=315.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=Round|*
+%AMOVALD23*
+21,1,0.0157,0.0394,0.0000,0.0000,45.0*
+1,1,0.0394,-0.0056,-0.0056*
+1,1,0.0394,0.0056,0.0056*
+%
+G04:AMPARAMS|DCode=37|XSize=47.4mil|YSize=63.1mil|CornerRadius=0mil|HoleSize=0mil|Usage=FLASHONLY|Rotation=315.000|XOffset=0mil|YOffset=0mil|HoleType=Round|Shape=Round|*
+%AMOVALD37*
+21,1,0.0157,0.0474,0.0000,0.0000,45.0*
+1,1,0.0474,-0.0056,-0.0056*
+1,1,0.0474,0.0056,0.0056*
+%
